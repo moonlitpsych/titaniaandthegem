@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+    background-color: #34495e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-top: 0;
+    color: #3498db;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.info-panel {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 15px;
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.meter-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.meter-container label {
+    font-weight: bold;
+    min-width: 60px;
+}
+
+.meter {
+    width: 200px;
+    height: 25px;
+    background-color: #555;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 2px solid #333;
+}
+
+.meter-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.health-fill {
+    background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.sleep-fill {
+    background: linear-gradient(90deg, #9b59b6, #8e44ad);
+}
+
+.day-night-indicator {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 5px;
+    min-width: 80px;
+}
+
+.day-night-indicator.day {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+.day-night-indicator.night {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    border: 2px solid #3498db;
+}
+
+#gameCanvas {
+    border: 3px solid #3498db;
+    border-radius: 5px;
+    background-color: #87CEEB;
+    display: block;
+    margin: 0 auto;
+}
+
+.controls {
+    margin-top: 15px;
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.controls p {
+    margin: 5px 0;
+}
+
+.controls strong {
+    color: #3498db;
+}
